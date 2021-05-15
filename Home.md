@@ -3,6 +3,7 @@ Welcome to the slang wiki!
 # How to build slang v0.17.5 custom for NVIDIA Falcor with VS2019
 * STEP 1. git clone https://github.com/shader-slang/slang.git -b "v0.17.5"
   * https://github.com/shader-slang/slang/tree/v0.17.5
+  * https://github.com/msgfx/slang/tree/v0.17.5_falcor_vs2019
 * STEP 2. git submodule update --init
 * STEP 3. set SLANG_TAG_VERSION to "v0.17.5" in slang-tag-version.h
 * STEP 4. copy premake5 alpha16 to slang\external\slang-binaries\premake\premake-5.0.0-alpha13\bin\windows-x64
