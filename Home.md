@@ -11,7 +11,7 @@ Welcome to the slang wiki!
 * STEP 5. rewrite premake5.lua in flags {} to staticruntime "On"
   * https://github.com/premake/premake-core/wiki/staticruntime
 * STEP 6. premake.bat vs2019
-* STEP 7. coppy nvapi R440 to slang-0.17.5/external/nvapi
+* STEP 7. copy nvapi R440 to slang-0.17.5/external/nvapi
 * STEP 8. devenv slang.sln
 * STEP 9. retarget to latest Windows SDK (Windows SDK 19042.928)
 * STEP 10. change warning level from W4 to W3 on slang.vcxproj for avoid C2220
